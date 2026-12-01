@@ -2,7 +2,7 @@
    CRAFTLY — MODERN STUDIO
    Main Stylesheet
    Owner: Nayon Ahamed
-   Brand: NCX / NayonCodeX
+   Brand: NayonCodeX
 ========================================== */
 
 /* 01. THEME VARIABLES */
@@ -1089,6 +1089,17 @@ input:focus-visible {
   margin-bottom: 20px;
   color: var(--muted);
   font-size: 12px;
+}
+
+.about-credit a,
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.about-credit a:hover,
+.footer a:hover {
+  text-decoration: underline;
 }
 
 .version-label {

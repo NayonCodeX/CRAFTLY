@@ -1,6 +1,6 @@
 /* ==========================================
    CRAFTLY — Main JavaScript
-   Build by Nayon Ahamed | NCX
+   Build by Nayon Ahamed
    ========================================== */
 
 "use strict";
