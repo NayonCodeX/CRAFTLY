@@ -3,9 +3,11 @@
 **CRAFTLY** is an AI-powered website builder by [Nayon Ahamed — NayonCodeX](https://github.com/NayonCodeX).
 Create, design and build websites with live preview, responsive templates, a code editor, AI assistance and website export — all in your browser, no account needed.
 
-## 🌐 Live Demo
+## 🌐 Live Demo — v1.0.1
 
 **[Try CRAFTLY live](https://nayoncodex.github.io/CRAFTLY/)** — the app runs directly in your browser via GitHub Pages, no download needed.
+
+📱 **Install on your phone (PWA):** open the live site in Chrome, tap **⋮ → Add to Home Screen / Install app** — CRAFTLY then opens like a normal app and works offline.
 
 ## ⬇️ Download
 
@@ -44,6 +46,7 @@ Anyone can download and use it — no build step, no install, no server:
 | `style.css` | Builder design |
 | `script.js` | All logic: AI builder, templates, preview, editor, export |
 | `logo.svg` | CRAFTLY logo |
+| `manifest.json` / `sw.js` / `icon-192.png` / `icon-512.png` | PWA install + offline support |
 | `sitemap.xml` / `robots.txt` | Search-engine discoverability |
 
 ## 🛠 Built with
@@ -56,4 +59,4 @@ Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebo
 
 ## 📄 License
 
-Free to use and share. See the [LICENSE](./LICENSE) for the full text.
+Free to use and share.

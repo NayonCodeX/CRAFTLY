@@ -24,6 +24,8 @@
   <meta name="twitter:image" content="https://nayoncodex.github.io/CRAFTLY/og-image.png">
   <title>CRAFTLY — Modern Website Studio by Nayon Ahamed</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -646,7 +648,7 @@ button {
               <a href="https://github.com/NayonCodeX">GitHub</a> · <a href="https://facebook.com/NayonAhamedOfficial">Facebook</a>
             </p>
 
-            <span class="version-label">Version 1.0.0 · Under Development</span>
+            <span class="version-label">Version 1.0.1</span>
           </div>
 
         </section>
@@ -704,5 +706,11 @@ button {
   <!-- JavaScript -->
   <script src="script.js" defer></script>
 
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+  </script>
 </body>
+
       </html>
